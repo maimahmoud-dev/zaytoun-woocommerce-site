@@ -1,5 +1,9 @@
 <?php
 /**
+ * The shop hero already prints the page title; drop WooCommerce's duplicate.
+ */
+add_filter( 'woocommerce_show_page_title', '__return_false' );
+/**
  * Zaytoun theme functions.
  *
  * @package Zaytoun

@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<p>
 					<?php esc_html_e( 'Delivery in 2-4 working days', 'zaytoun' ); ?><br>
 					<?php esc_html_e( 'Free delivery over 500 EGP', 'zaytoun' ); ?><br>
-					<a href="mailto:orders@zaytoun.example">orders@zaytoun.example</a>
+					<span>orders@zaytoun.example</span>
 				</p>
 			</div>
 			<div>
