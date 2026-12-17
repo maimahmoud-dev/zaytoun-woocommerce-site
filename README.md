@@ -49,11 +49,12 @@ then install WooCommerce from the plugins screen and run `wp zaytoun demo` in th
 
 ## Screenshots
 
+Captured from the GitHub Pages preview.
+
 | Phone (390 px) | Desktop (1440 px) |
 | --- | --- |
-| ![Phone](screenshot-phone-home.png) | ![Desktop](screenshot-desktop-home.png) |
+| ![Phone](screenshots/phone-home.png) | ![Desktop](screenshots/desktop-shop.png) |
 
-More: `screenshot-desktop-shop.png`, `screenshot-desktop-product.png`, `screenshot-desktop-cart.png`, `screenshot-phone-shop.png`.
 
 ## Notes
 
