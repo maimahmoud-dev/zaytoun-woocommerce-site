@@ -129,6 +129,11 @@ p:last-child { margin-bottom: 0; }
 .woocommerce ul.products li.product .button, ul.products li.product .button { margin: auto 16px 0 !important; width: calc(100% - 32px) !important; padding: 11px 14px !important; font-size: .88rem !important; }
 .woocommerce ul.products li.product .star-rating { margin: 0 16px 8px; }
 
+/* Block grid containers must not shrink-wrap at desktop widths */
+.wc-block-grid { display: block !important; width: 100% !important; max-width: none !important; }
+.wc-block-grid__products { width: 100% !important; }
+.wc-block-grid__product { width: auto !important; max-width: none !important; flex: none !important; }
+
 /* Product block grid (cart cross-sells): same card as the shop */
 .wc-block-grid__products {
   display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
@@ -288,3 +293,6 @@ form.checkout #order_review { background: var(--card); border: 1px solid var(--l
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: .001ms !important; }
 }
+
+/* Cart and checkout are full width; the prose column cap does not apply */
+.woocommerce-cart .entry-content, .woocommerce-checkout .entry-content { max-width: none !important; }
